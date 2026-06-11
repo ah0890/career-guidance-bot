@@ -1,0 +1,14 @@
+# Environment variables — never commit secrets
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated PDF reports
+Career_Roadmap_*.pdf
+session_*.md

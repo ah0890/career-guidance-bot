@@ -1,0 +1,5 @@
+groq
+rich
+xhtml2pdf
+markdown
+python-dotenv
